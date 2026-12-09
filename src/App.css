@@ -1,0 +1,56 @@
+#root {
+  display: grid;
+  place-items: center;
+  text-align: left;
+}
+
+.name-app {
+  box-sizing: border-box;
+  width: 360px;
+  max-width: calc(100% - 40px);
+}
+
+.name-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.name-form label {
+  color: var(--text-h);
+  font-size: 15px;
+}
+
+.name-form input {
+  box-sizing: border-box;
+  width: 100%;
+  height: 42px;
+  padding: 0 10px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--bg);
+  color: var(--text-h);
+  font: inherit;
+}
+
+.name-form input:focus {
+  outline: 2px solid var(--accent-border);
+}
+
+.name-form button {
+  min-height: 42px;
+  border: 0;
+  border-radius: 4px;
+  background: var(--accent);
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.name-result {
+  margin: 18px 0 0;
+  color: var(--text-h);
+  font-size: 20px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
